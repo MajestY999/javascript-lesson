@@ -1,10 +1,12 @@
-const userName = "Вася Пупкин"; //при использовании эмодзи будут некоторые проблемы при выведении в консоль
-console.log(userName.charAt(2));
+// Упражнение - выделение имени
+const fullUserName = "Вася aka Terminator Perdinator Пупкин";
+
+const userName = fullUserName.slice(0, fullUserName.indexOf(" "));
 console.log(userName);
 
-console.log(userName.length);
-console.log(userName.indexOf("а")); //11 индекс
-console.log(userName.lastIndexOf("а"));
-console.log(userName.includes("уп")); //true
+const userSurname = fullUserName.slice(
+  fullUserName.lastIndexOf(" ") + 1,
+  fullUserName.length,
+);
 
-console.log(userName.slice(0, 8));
+console.log(userSurname);
