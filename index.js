@@ -1,12 +1,5 @@
-const userFullName = "Вася Пупкин Васильевич";
-// из строки в массив
-console.log(userFullName.split(" "));
-const [firstName, familyName, lastName] = userFullName.split(" ");
-console.log(firstName);
-console.log(familyName);
-console.log(lastName);
+const film = ' Звездные воины '
 
-
-//из массива в строку
-const arr = ["Ты", "Знаешь", "JS"];
-console.log(arr.join(' '));
+console.log(film.padStart(50, '*'));
+console.log(film.padEnd(50, '*'));
+console.log(film.repeat(3));
