@@ -1,5 +1,6 @@
-const film = ' Звездные воины '
+const card = "2834234503458353";
 
-console.log(film.padStart(50, '*'));
-console.log(film.padEnd(50, '*'));
-console.log(film.repeat(3));
+const num = [];
+
+card.slice("-4").padStart(16, "*");
+console.log(card.slice("-4").padStart(16, "*"));
