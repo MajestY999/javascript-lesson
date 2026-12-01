@@ -1,12 +1,23 @@
 const users = [
-  { name: "Вася", age: 30 },
-  { name: "Катя", age: 18 },
-  { name: "Аня", age: 40 },
-  { name: "Петя", age: 25 },
+  {
+    name: "Вася",
+    surname: "Пупкин",
+    age: 30,
+    skills: ["Разработка", "DevOps"],
+  },
+  {
+    name: "Катя",
+    age: 18,
+    surname: "Белова",
+    skills: ["Дизайн"],
+  },
 ];
 
-const res = users.sort((a, b) => {
-  return a.age - b.age;
+const res = users.map((user) => {
+  return {
+    fullName: user.name + " " + user.surname,
+    skills: user.skills.length,
+  };
 });
 
 console.log(res);
