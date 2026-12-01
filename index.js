@@ -1,23 +1,16 @@
-const users = [
-  {
-    name: "Вася",
-    surname: "Пупкин",
-    age: 30,
-    skills: ["Разработка", "DevOps"],
-  },
-  {
-    name: "Катя",
-    age: 18,
-    surname: "Белова",
-    skills: ["Дизайн"],
-  },
-];
+//Методы обьектов
 
-const res = users.map((user) => {
-  return {
-    fullName: user.name + " " + user.surname,
-    skills: user.skills.length,
-  };
-});
+const user = {
+  name: "Вася",
+  surname: "Пупкин",
+  age: 24,
+  getFullName: function () {
+    console.log(this);
+    return this.name + " " + this.surname;
+  },
+};
 
-console.log(res);
+console.log(user.getFullName());
+const arr = [1, 2];
+arr.sort();
+console.log(arr);
