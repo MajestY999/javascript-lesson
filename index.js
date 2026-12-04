@@ -1,22 +1,14 @@
-const  user = {
-  name: "Вася",
-  age: 40,
-  city: "Moscow",
+const cities = {
+  msk: {
+    temp: {
+      celcius: 25,
+    },
+  },
+  spb: {},
 };
+const city = "spb";
+// if (cities[city] != undefined && cities[city] != undefined) {
+//   console.log(cities[city].temp.celcius);
+// }
 
-const { age, ...userWithouAge } = user;
-
-
-const additionalData = {
-  skills: ["Разработка", "Дизайн"],
-  creditCard: "2342-2345-2734-2356",
-};
-user.test = '123'
-
-// user = {
-//   ...user,
-//   ...additionalData,
-// };
-
-
-console.log(user);
+console.log(cities[city]?.temp?.celcius); //если вдруг нет температуры то тогда весь объект будет undefined
